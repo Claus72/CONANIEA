@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección de Recursos Humanos"
+    id="2"
+    documentation="Implementa y desarrolla el sistema de gestión de recursos humanos para garantizar servidores públicos motivados e idóneos.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

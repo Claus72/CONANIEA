@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Capacitación y Desarrollo"
+    id="27"
+    documentation="Coordina y monitorea la ejecución de programas de formación para el personal.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

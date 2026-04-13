@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de cambios de infraestructura"
+    id="id-c7b2c05feb604c2cb2a7c0cedba50cdb"
+    documentation="Registro formal de las modificaciones realizadas sobre componentes de infraestructura tecnológica, incluyendo su justificación, autorización y fecha de ejecución."/>

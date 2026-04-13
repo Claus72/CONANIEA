@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar y desarrollar personas"
+    id="C3"
+    documentation="Asegurar la disponibilidad, el desarrollo y el desempeño del talento humano requerido por la organización, fortaleciendo sus capacidades y condiciones laborales en función de los objetivos institucionales.">
+  <properties
+      key="continuumClassification"
+      value="macro"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.10"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.42"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de disponibilidad y uso de fondos"
+    id="id-2c04951f42b447e49b687166db5bcef8"
+    documentation="Proceso destinado a asegurar la disponibilidad y legalidad del uso de los recursos financieros">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

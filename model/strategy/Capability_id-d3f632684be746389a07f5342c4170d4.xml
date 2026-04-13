@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Coordinar y prestar los servicios logísticos operativos"
+    id="id-d3f632684be746389a07f5342c4170d4"
+    documentation="Capacidad para organizar y supervisar la prestación de servicios como limpieza, mensajería, transporte, apoyo a eventos y provisión de insumos básicos.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

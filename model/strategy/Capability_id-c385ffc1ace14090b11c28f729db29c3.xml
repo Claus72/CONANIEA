@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar proveedores y registro de oferentes"
+    id="id-c385ffc1ace14090b11c28f729db29c3"
+    documentation="Capacidad para administrar la base de proveedores, evaluar desempeño y promover competencia y diversidad en la oferta.">
+  <properties
+      key="madurezCapacidad"
+      value="3.3"/>
+</archimate:Capability>

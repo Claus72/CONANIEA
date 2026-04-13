@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de información e inteligencia institucional"
+    id="id-160f0aae7289491cbc8e559c71d2cc92"
+    documentation="Proceso mediante el cual se integran, organizan y analizan datos e información provenientes de distintas capacidades de la institución, con el propósito de producir insumos analíticos que permitan comprender el desempeño organizacional, el contexto de actuación y los factores que condicionan la toma de decisiones institucionales.">
+  <properties
+      key="estadoProceso"
+      value="1"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Investigar y documentar casos"
+    id="id-ce208c0027a34125b8ebc721d852d599"
+    documentation="Realizar investigaciones exhaustivas, recopilando y analizando información relevante para comprender el contexto y las implicaciones del caso.​">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.5"/>
+</archimate:Capability>

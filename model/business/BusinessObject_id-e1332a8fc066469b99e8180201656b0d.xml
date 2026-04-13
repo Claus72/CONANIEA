@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de vulnerabilidades de seguridad"
+    id="id-e1332a8fc066469b99e8180201656b0d"
+    documentation="Inventario documentado de debilidades identificadas en sistemas, infraestructuras o prácticas organizacionales que puedan ser explotadas para comprometer la seguridad de la información."/>

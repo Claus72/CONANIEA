@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de voluntariado"
+    id="id-8a6a489e42f7491d9bb7deca445eff88"
+    documentation="Proceso mediante el cual se organiza la participación voluntaria de personas interesadas en contribuir al empoderamiento ciudadano, la educación en derechos y el acompañamiento a comunidades, conforme a criterios de inclusión, responsabilidad y formación continua.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

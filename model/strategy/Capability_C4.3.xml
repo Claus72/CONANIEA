@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar compras y contrataciones"
+    id="C4.3"
+    documentation="Ejecutar procesos de compras y contrataciones públicas con criterios de legalidad, transparencia, eficiencia y alineación a la planificación institucional.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.12"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.95"/>
+</archimate:Capability>

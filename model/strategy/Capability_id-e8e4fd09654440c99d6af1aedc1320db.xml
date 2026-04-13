@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar cumplimiento legal y regulatorio"
+    id="id-e8e4fd09654440c99d6af1aedc1320db"
+    documentation="Asegurar que la institución cumple con las disposiciones legales, normativas y regulatorias aplicables a su operación, gestionando riesgos de incumplimiento y adaptando sus prácticas organizacionales al marco jurídico vigente.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="nodo"
+      value="CAF.C1.4"/>
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

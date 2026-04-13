@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Documentación de procedimientos por proceso"
+    id="id-563ba5eb4f264091bdc44ec7f18177f5"
+    documentation="Conjunto de documentos que describen, a nivel operativo, la forma en que se ejecutan los procesos institucionales. En el marco de esta arquitectura, se considera como evidencia de realización y como insumo para el análisis de madurez y consistencia operativa."/>

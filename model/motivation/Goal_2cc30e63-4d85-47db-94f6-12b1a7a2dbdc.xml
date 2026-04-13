@@ -1,0 +1,9 @@
+<archimate:Goal
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mejorar el nivel de seguridad pública en el marco del respeto de las libertades individuales"
+    id="2cc30e63-4d85-47db-94f6-12b1a7a2dbdc"
+    documentation="Abordaje de reclamos en el ámbito del derecho policial, penal, penitenciario, seguridad social (pensiones y salud), mediante mecanismos de prevención que posibiliten que el usuario no tenga necesidad de reclamar para que su derecho sea atendido.">
+  <properties
+      key="nodo"
+      value="2.2"/>
+</archimate:Goal>

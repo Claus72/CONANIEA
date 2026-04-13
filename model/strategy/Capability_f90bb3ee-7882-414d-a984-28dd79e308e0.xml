@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Analizar y clasificar casos"
+    id="f90bb3ee-7882-414d-a984-28dd79e308e0"
+    documentation="Evaluar la naturaleza y gravedad de los casos, determinando su procedencia y asignando el tratamiento adecuado.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.8"/>
+</archimate:Capability>

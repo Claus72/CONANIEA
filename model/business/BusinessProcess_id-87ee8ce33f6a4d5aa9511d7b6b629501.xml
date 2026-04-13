@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de servicio de mayordomía"
+    id="id-87ee8ce33f6a4d5aa9511d7b6b629501"
+    documentation="Proceso encargado de coordinar la limpieza, el orden y los servicios básicos de apoyo logístico en las instalaciones institucionales, incluyendo la provisión de café, agua y refrigerios así como el mantenimiento de espacios comunes de alimentación.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

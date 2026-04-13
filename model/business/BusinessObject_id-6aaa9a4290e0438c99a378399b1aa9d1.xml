@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de solicitudes de acceso a la información"
+    id="id-6aaa9a4290e0438c99a378399b1aa9d1"
+    documentation="Catálogo que contiene las solicitudes de información pública realizadas por la ciudadanía, incluyendo fecha, contenido, canal de ingreso y estado de tramitación."/>

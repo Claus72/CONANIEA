@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="La institución detecta posible violación de derechos sin solicitud ciudadana"
+    id="c7ea70e6-bb52-4f2c-8ddc-149dfdaa9e5d"
+    documentation="A través de monitoreos o denuncias públicas, el Defensor del Pueblo inicia una actuación sin requerimiento directo del ciudadano.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

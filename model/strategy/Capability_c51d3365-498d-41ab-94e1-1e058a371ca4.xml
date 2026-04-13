@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Analizar políticas públicas vigentes"
+    id="c51d3365-498d-41ab-94e1-1e058a371ca4"
+    documentation="Habilidad para evaluar el impacto, pertinencia o brechas de leyes, políticas y prácticas estatales en materia de derechos.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar la documentación de procesos"
+    id="id-e2068f9b59144c38bb94857f9959234f"
+    documentation="Asegurar el registro, formalización, actualización y disponibilidad de los procesos institucionales definidos, aplicando los estándares del sistema de gestión y garantizando su trazabilidad, integridad y uso efectivo.">
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="origen"
+      value="Estándar"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

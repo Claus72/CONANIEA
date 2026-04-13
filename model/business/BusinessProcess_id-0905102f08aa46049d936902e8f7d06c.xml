@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de demandas comunitarias"
+    id="id-0905102f08aa46049d936902e8f7d06c"
+    documentation="Proceso institucional orientado a registrar, analizar, documentar y dar seguimiento a situaciones reportadas por comunidades organizadas o actores sociales, que puedan constituir vulneraciones colectivas de derechos fundamentales, generando respuestas que incluyan mediación, coordinación interinstitucional o derivación estratégica.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

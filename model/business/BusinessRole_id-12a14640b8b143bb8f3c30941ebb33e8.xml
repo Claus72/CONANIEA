@@ -1,0 +1,11 @@
+<archimate:BusinessRole
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Reclamante"
+    id="id-12a14640b8b143bb8f3c30941ebb33e8">
+  <properties
+      key="fuente"
+      value="Ley 19-01"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+</archimate:BusinessRole>

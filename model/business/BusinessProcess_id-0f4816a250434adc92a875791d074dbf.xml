@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión del cumplimiento e integridad institucional"
+    id="id-0f4816a250434adc92a875791d074dbf"
+    documentation="Proceso orientado a verificar la adecuación de la actuación institucional al marco legal, normativo y ético vigente. Incluye el monitoreo del cumplimiento normativo, la prevención de conflictos de interés y la evaluación del sistema de integridad pública.">
+  <properties
+      key="estadoProceso"
+      value="2"/>
+</archimate:BusinessProcess>

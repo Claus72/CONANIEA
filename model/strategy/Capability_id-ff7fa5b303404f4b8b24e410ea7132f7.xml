@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Evaluar y cerrar casos"
+    id="id-ff7fa5b303404f4b8b24e410ea7132f7"
+    documentation="Informar a las partes involucradas sobre el resultado del caso y cerrar el expediente de manera transparente y documentada.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.8"/>
+</archimate:Capability>

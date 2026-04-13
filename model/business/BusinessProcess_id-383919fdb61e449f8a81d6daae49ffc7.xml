@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Procesamiento de datos"
+    id="id-383919fdb61e449f8a81d6daae49ffc7"
+    documentation="Proceso mediante el cual se organiza, codifica, sistematiza y depura la información recolectada para su análisis posterior.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

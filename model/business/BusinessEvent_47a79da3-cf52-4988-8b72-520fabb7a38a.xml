@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ciudadano expresa inconformidad con la prestación de un servicio público"
+    id="47a79da3-cf52-4988-8b72-520fabb7a38a"
+    documentation="El ciudadano manifiesta insatisfacción con un servicio recibido por parte de una entidad pública.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

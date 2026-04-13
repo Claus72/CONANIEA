@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar las operaciones"
+    id="C2.4"
+    documentation="Traducir los objetivos estratégicos en planes operativos anuales, presupuestos y acciones concretas, con criterios de eficiencia, eficacia y viabilidad.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.2.2"/>
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Proceso predecesor"
+    id="id-9248771619c3435caac8bdc5f4353e9a"
+    documentation="Proceso perteneciente a otra capacidad y que determina la ejecución de uno o más procesos de la capacidad analizada, creando una dependencia funcional entre esta y la primera."/>

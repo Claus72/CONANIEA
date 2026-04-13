@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Producir materiales didácticos"
+    id="af66e183-e4a0-4035-a5d6-bcf8dfc525c1"
+    documentation="Capacidad para generar contenidos pedagógicos en diversos formatos que apoyen la labor de formación ciudadana.">
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

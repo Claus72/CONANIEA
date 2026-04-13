@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de almacén"
+    id="id-97e926a50693488b96c7d781ac74b123"
+    documentation="Proceso responsable de la administración de los bienes de consumo institucional, abarcando su recepción, almacenamiento, control de inventario y despacho.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

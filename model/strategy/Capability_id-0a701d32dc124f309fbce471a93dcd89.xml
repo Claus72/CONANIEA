@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar inventario y bienes institucionales"
+    id="id-0a701d32dc124f309fbce471a93dcd89"
+    documentation="Capacidad para controlar, registrar y mantener actualizado el inventario de activos físicos asignados a la institución.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

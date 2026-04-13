@@ -1,0 +1,11 @@
+<archimate:RealizationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-d94536f9e225489393294c3bce19b626">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_13.xml#13"/>
+  <target
+      xsi:type="archimate:CourseOfAction"
+      href="CourseOfAction_7dcc3f9c-7295-4da0-b3ba-dfa42ccf968f.xml#7dcc3f9c-7295-4da0-b3ba-dfa42ccf968f"/>
+</archimate:RealizationRelationship>

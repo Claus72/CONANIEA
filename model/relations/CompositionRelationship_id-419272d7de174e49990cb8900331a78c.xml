@@ -1,0 +1,11 @@
+<archimate:CompositionRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-419272d7de174e49990cb8900331a78c">
+  <source
+      xsi:type="archimate:Capability"
+      href="Capability_C1.3.xml#C1.3"/>
+  <target
+      xsi:type="archimate:Capability"
+      href="Capability_id-e8e4fd09654440c99d6af1aedc1320db.xml#id-e8e4fd09654440c99d6af1aedc1320db"/>
+</archimate:CompositionRelationship>

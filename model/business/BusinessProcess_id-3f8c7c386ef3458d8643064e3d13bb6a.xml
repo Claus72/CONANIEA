@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de transparencia y rendición de cuentas"
+    id="id-3f8c7c386ef3458d8643064e3d13bb6a"
+    documentation="Proceso que garantiza el acceso ciudadano a la información pública y la difusión sistemática de resultados institucionales. Abarca la tramitación de solicitudes de información, la producción de respuestas institucionales y la elaboración de informes de rendición de cuentas.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Correspondencia saliente"
+    id="id-cb460bb57ac94059b4b6901b6f1fa5f4"
+    documentation="Evento que ocurre cuando la institución emite una comunicación formal dirigida a un destinatario externo."/>

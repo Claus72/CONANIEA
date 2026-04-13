@@ -1,0 +1,27 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar relaciones con partes interesadas"
+    id="C1.4"
+    documentation="Identificar, comprometer y coordinar actores clave internos y externos que influyen en la misión institucional, incluyendo ciudadanía, otras instituciones y aliados estratégicos.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="LID-"/>
+  <properties
+      key="impactoFODA"
+      value="3"/>
+  <properties
+      key="nodo"
+      value="LID-"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

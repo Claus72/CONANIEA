@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Seleccionar y vincular al personal"
+    id="C3.2"
+    documentation="Capacidad para gestionar procesos de reclutamiento, selección e incorporación de personas conforme a criterios de mérito, equidad y adecuación al perfil requerido.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="CAF.C3.2"/>
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

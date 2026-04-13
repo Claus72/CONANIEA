@@ -1,0 +1,10 @@
+<archimate:Contract
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Política de incidencia y participación"
+    id="id-e1dfa65f3137471b9edd2485d6e12799">
+  <properties
+      key="EstadoObjeto"
+      value="Crear"/>
+  <profiles
+      href="folder.xml#id-38d48456f13843ea8031ba128a07f4ec"/>
+</archimate:Contract>

@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Formulación, Monitoreo y Evaluación de Planes, Programas y Proyectos"
+    id="31"
+    documentation="Coordina la planificación, monitoreo y evaluación de proyectos institucionales.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

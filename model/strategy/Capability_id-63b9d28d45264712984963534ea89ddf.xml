@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar canales de comunicación pública"
+    id="id-63b9d28d45264712984963534ea89ddf"
+    documentation="Competencia para operar medios propios y articular con plataformas aliadas o comunitarias que amplifiquen el alcance de los mensajes.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.5"/>
+</archimate:Capability>

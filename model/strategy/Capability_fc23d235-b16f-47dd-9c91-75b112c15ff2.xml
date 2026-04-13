@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Promover y difundir contenido institucional"
+    id="fc23d235-b16f-47dd-9c91-75b112c15ff2"
+    documentation="Capacidad para posicionar los derechos humanos como valor compartido y pauta de convivencia, mediante la difusión accesible, culturalmente pertinente y estratégicamente articulada de contenidos y mensajes que fortalezcan su ejercicio.">
+  <properties
+      key="nodo"
+      value="ARQ-01.02.15"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.80"/>
+</archimate:Capability>

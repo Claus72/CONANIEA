@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Implementar campañas de sensibilización"
+    id="08c21e77-f8c0-435a-9bed-ade71ad3e3cf"
+    documentation="Capacidad para planificar, ejecutar y evaluar campañas temáticas dirigidas a públicos específicos.">
+  <properties
+      key="impactoFODA"
+      value="3"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

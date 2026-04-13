@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Presentar informes financieros y rendición de cuentas"
+    id="id-f16d456f93a84017a8fd40496c833e5d"
+    documentation="Capacidad para elaborar reportes internos y externos sobre la gestión financiera, en cumplimiento de las obligaciones de transparencia y control.">
+  <properties
+      key="madurezCapacidad"
+      value="3.3"/>
+</archimate:Capability>

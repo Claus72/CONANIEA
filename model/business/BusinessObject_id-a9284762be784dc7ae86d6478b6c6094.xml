@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Información habilitante"
+    id="id-a9284762be784dc7ae86d6478b6c6094"
+    documentation="Producto de información proveniente de otra capacidad determinante para la realización de uno o más procesos de la capacidad analizada, creando una dependencia funcional entre ambas capacidades en virtud de la disponibilidad de la información."/>

@@ -1,0 +1,27 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseñar y gestionar la oferta educativa"
+    id="53090f30-e98b-4a42-9a21-3da959c501c3"
+    documentation="Capacidad institucional para construir y sostener propuestas educativas inclusivas y orientadas a la apropiación social de los derechos.">
+  <properties
+      key="continuumClassification"
+      value="Específico organización"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.07"/>
+  <properties
+      key="fuente"
+      value="Elaboración propia"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.73"/>
+  <properties
+      key="nodoDocumental"
+      value="EDU"/>
+</archimate:Capability>

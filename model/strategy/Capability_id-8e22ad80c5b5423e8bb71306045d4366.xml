@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rendir cuentas y retroalimentar decisiones"
+    id="id-8e22ad80c5b5423e8bb71306045d4366"
+    documentation="Capacidad para garantizar la disponibilidad, transparencia y entrega de información sobre la gestión institucional, tanto de manera proactiva como en respuesta a solicitudes ">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="nodo"
+      value="CAF.C8.3"/>
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.5"/>
+</archimate:Capability>

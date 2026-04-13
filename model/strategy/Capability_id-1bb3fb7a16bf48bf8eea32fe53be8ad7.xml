@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Desarrollar e integrar soluciones de software"
+    id="id-1bb3fb7a16bf48bf8eea32fe53be8ad7"
+    documentation="Capacidad para diseñar, construir, adaptar y evolucionar soluciones de software que respondan a las necesidades funcionales de la institución.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="1.8"/>
+</archimate:Capability>

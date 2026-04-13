@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Monitorear y medir procesos"
+    id="765910c1-f44b-44a8-a37e-42e40baea44f"
+    documentation="Establecer indicadores y métodos de seguimiento que permitan evaluar el desempeño y la eficacia de los procesos definidos.">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Formular la estrategia institucional"
+    id="C2.1"
+    documentation="Formular estrategias institucionales claras, medibles y orientadas a resultados, fundamentadas en análisis del entorno, evaluación de capacidades y alineación con políticas públicas.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C2.1"/>
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

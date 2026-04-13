@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección de Tecnología de la Información y Comunicación"
+    id="12"
+    documentation="Dirige proyectos tecnológicos, administra redes y bases de datos, y provee soporte técnico institucional.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

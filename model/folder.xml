@@ -1,0 +1,40 @@
+<archimate:ArchimateModel
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Arquitectura empresarial Defensor del Pueblo"
+    id="id-df2b51185ee54d348f8aaed53d45daf2"
+    version="5.0.0">
+  <properties
+      key="autor"
+      value="Claudio Peri"/>
+  <properties
+      key="changelogPath"
+      value="C:\Users\claud\OneDrive\Documents\Defensor del pueblo\EA Defensor del pueblo"/>
+  <profiles
+      name="Requisito ISO9001"
+      id="id-cbfb83d1504242fc9d16cd47be633867"
+      conceptType="Requirement"/>
+  <profiles
+      name="Métrica"
+      id="id-99e385c5bb5343f89c6bc609b1b0b72a"
+      conceptType="Assessment"/>
+  <profiles
+      name="Fortaleza"
+      id="id-6e5191b7940443348047d7ed41d2f576"
+      conceptType="Assessment"/>
+  <profiles
+      name="Debilidad"
+      id="id-7cb105795d504ff9b9a51380f1d3e828"
+      conceptType="Assessment"/>
+  <profiles
+      name="Oportunidad"
+      id="id-16170a8e47ef43f9953696b8725d2394"
+      conceptType="Assessment"/>
+  <profiles
+      name="Amenaza"
+      id="id-20946d7b2d2c447fb1dc2a31f30eb23e"
+      conceptType="Assessment"/>
+  <profiles
+      name="Política institucional"
+      id="id-38d48456f13843ea8031ba128a07f4ec"
+      conceptType="Contract"/>
+</archimate:ArchimateModel>

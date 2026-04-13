@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar los recursos humanos"
+    id="C3.1"
+    documentation="Proyectar y dimensionar las necesidades de personal, considerando perfiles, competencias, carga de trabajo y evolución institucional.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="CAF.C3.1"/>
+  <properties
+      key="impactoFODA"
+      value="-3"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="2. Panorama arquitectónico"
+    id="id-4ce764402c3b4242a2f5995d7ea2a910"
+    documentation="Representa el estado actual de la arquitectura en cada capa (negocio, aplicaciones, tecnología), incluyendo vistas de contexto y entorno. Solo se modela aquí lo vigente y en operación al momento del levantamiento. No deben incluirse elementos objetivo ni futuros.">
+  <features
+      name="labelExpression"
+      value="${property:tipoDocCod} - ${name} -${property:estado}, ${property:version} "/>
+</archimate:Folder>

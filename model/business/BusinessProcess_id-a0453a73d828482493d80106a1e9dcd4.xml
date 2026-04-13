@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Orientación y conducción estratégica"
+    id="id-a0453a73d828482493d80106a1e9dcd4"
+    documentation="Definir prioridades, adoptar decisiones estratégicas y establecer lineamientos de alto nivel, integrando información sobre desempeño, riesgos, situación financiera y contexto institucional para orientar la acción organizacional.">
+  <properties
+      key="estadoProceso"
+      value="1"/>
+</archimate:BusinessProcess>

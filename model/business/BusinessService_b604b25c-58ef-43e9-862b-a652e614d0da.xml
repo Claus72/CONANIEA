@@ -1,0 +1,18 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Orientación asistida"
+    id="b604b25c-58ef-43e9-862b-a652e614d0da"
+    documentation="Asesoría brindada por el Defensor del Pueblo para prevenir la vulneración de derechos fundamentales.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessService>

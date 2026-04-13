@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseño estratégico de comunicaciones institucionales"
+    id="id-12cde4c302ef44d5af7c1226ad418727"
+    documentation="Capacidad para definir enfoques, marcos narrativos y líneas discursivas que fortalezcan la comprensión y apropiación de los derechos en la sociedad y el mandato institucional">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

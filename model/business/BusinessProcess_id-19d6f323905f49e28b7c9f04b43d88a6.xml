@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de prensa "
+    id="id-19d6f323905f49e28b7c9f04b43d88a6"
+    documentation="Proceso mediante el cual se canaliza la relación operativa con medios de comunicación externos para la difusión de contenido institucional.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

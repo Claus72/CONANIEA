@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Seguridad"
+    id="7"
+    documentation="Garantiza la seguridad física de inmuebles, personal y visitantes de la institución.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

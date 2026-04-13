@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de riesgos institucionales"
+    id="id-435c40d318534ff593f746635ba5d241"
+    documentation="Proceso mediante el cual se identifican, evalúan, priorizan y monitorean los riesgos que puedan afectar el cumplimiento de los objetivos institucionales. Implica la construcción de un registro y mapa de riesgos, el diseño de estrategias de mitigación y el seguimiento de su implementación.">
+  <properties
+      key="estadoProceso"
+      value="2"/>
+</archimate:BusinessProcess>

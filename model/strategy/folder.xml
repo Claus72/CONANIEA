@@ -1,0 +1,9 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Strategy"
+    id="id-788ece0fcd0743318bce097faa8abf81"
+    type="strategy">
+  <features
+      name="labelExpression"
+      value="${property:nodo} ${name}"/>
+</archimate:Folder>

@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de ofertas"
+    id="id-8cffcdf3220e43c6bd312b0a249c657b"
+    documentation="Proceso destinado a asegurar la competitividad de los procesos de compra y la elegibilidad de las ofertas recibidas.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

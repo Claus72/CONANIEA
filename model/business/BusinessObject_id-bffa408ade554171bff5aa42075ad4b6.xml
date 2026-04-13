@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Historial de versiones"
+    id="id-bffa408ade554171bff5aa42075ad4b6"
+    documentation="Registro de modificaciones realizadas sobre documentos controlados, indicando fechas, responsables y motivos de cambio."/>

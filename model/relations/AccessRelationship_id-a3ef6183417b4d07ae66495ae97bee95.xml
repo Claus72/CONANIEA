@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-a3ef6183417b4d07ae66495ae97bee95"
+    accessType="1">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-06fb265ddbbf4d8ea9bc449666c90be0.xml#id-06fb265ddbbf4d8ea9bc449666c90be0"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-4dc12750c4b745ddb80104e5217bc8b0.xml#id-4dc12750c4b745ddb80104e5217bc8b0"/>
+</archimate:AccessRelationship>

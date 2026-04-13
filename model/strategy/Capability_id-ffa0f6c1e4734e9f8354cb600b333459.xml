@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ejecutar y registrar la ejecución presupuestaria"
+    id="id-ffa0f6c1e4734e9f8354cb600b333459"
+    documentation="Capacidad para gestionar el gasto conforme a los créditos aprobados, registrando de forma oportuna y precisa las operaciones financieras.">
+  <properties
+      key="impactoFODA"
+      value="-3"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.8"/>
+</archimate:Capability>

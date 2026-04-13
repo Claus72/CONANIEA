@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Levantamiento de información"
+    id="id-091201ce13e34651a543452a0878eb06"
+    documentation="Proceso orientado a recolectar datos primarios y secundarios pertinentes a la investigación, mediante diversas técnicas e instrumentos.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

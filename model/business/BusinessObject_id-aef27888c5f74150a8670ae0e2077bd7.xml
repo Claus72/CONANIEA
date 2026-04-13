@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Alerta de incidente crítico de seguridad de la información"
+    id="id-aef27888c5f74150a8670ae0e2077bd7"
+    documentation="Comunicación formal de carácter inmediato emitida cuando un incidente de seguridad alcanza un umbral de criticidad capaz de comprometer significativamente la confidencialidad, integridad o disponibilidad de la información institucional, o de afectar la continuidad operativa y reputacional de la organización."/>

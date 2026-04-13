@@ -1,0 +1,5 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="1. Metamodelo arquitectura"
+    id="id-f7f02a6255d246bf91c3ada2a8766b82"
+    documentation="Contiene las definiciones, convenciones y estructuras base para el modelado. Esta carpeta actúa como referencia metodológica y debe revisarse antes de construir cualquier vista. Incluye elementos como metaclases, convenciones de color, tipologías de vistas y principios de organización."/>

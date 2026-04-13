@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ficha de vehículo"
+    id="id-f098e02d2d304cfbae5c32843b4cdcbb"
+    documentation="Registro estructurado que consolida la información técnica, administrativa y de mantenimiento asociada a un vehículo institucional."/>

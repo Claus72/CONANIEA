@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar información e inteligencia organizacional"
+    id="C8.1"
+    documentation="Asegurar la disponibilidad, integridad y trazabilidad de los datos e indicadores necesarios para respladar una medición confiable, sostenible y útil para la rendición de cuentas.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C8.1"/>
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2"/>
+</archimate:Capability>

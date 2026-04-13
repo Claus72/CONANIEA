@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Investigación de casos"
+    id="id-a42bbf44771149c49f107e1ee173fce2"
+    documentation="Proceso orientado a recabar, sistematizar y documentar información relevante sobre los hechos reportados, con el objetivo de fortalecer la base de análisis para la intervención institucional.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

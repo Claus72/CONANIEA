@@ -1,0 +1,27 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar casos de vulneración de derechos"
+    id="a880591a-80b7-442f-affb-2ee785941f79"
+    documentation="Capacidad institucional para gestionar de manera integral los casos relacionados con la vulneración de derechos fundamentales, ya sean iniciados por reclamaciones ciudadanas o de oficio.">
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="fuente"
+      value="Elaboración propia"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.06"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.69"/>
+  <properties
+      key="nodoDocumental"
+      value="CAS"/>
+</archimate:Capability>

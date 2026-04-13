@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Monitorear y evaluar los resultados de las alianzas"
+    id="id-440b4e40354f476cb55121712cef4cfb"
+    documentation="Capacidad para revisar el cumplimiento de los acuerdos establecidos y valorar su aporte a los objetivos institucionales.">
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

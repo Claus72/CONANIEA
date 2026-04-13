@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Arquitectura de negocio"
+    id="id-e4d73a96176e4248acdbe0f544be53f7"
+    documentation="Etapa inicial del proceso para construir o actualizar el modelo de gestión del Defensor del Pueblo, en la que se desarrolla la representación estructurada del funcionamiento institucional mediante cuatro componentes: modelado funcional, modelado de capacidades, modelado de procesos y modelado de la estructura organizacional.&#xD;&#xA;Esta etapa establece la base conceptual sobre la cual se apoyan las fases posteriores y debe ejecutarse nuevamente —total o parcialmente— cuando se introducen cambios significativos en el alcance, las funciones o la organización.">
+  <properties
+      key="nodo"
+      value="ARQ-1.0"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,18 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Orientación por referimiento"
+    id="36862bcc-a816-4635-a0bb-d7181c4881aa"
+    documentation="Redirección del ciudadano a la entidad competente cuando el caso está fuera del alcance institucional.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessService>

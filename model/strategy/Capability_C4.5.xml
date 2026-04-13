@@ -1,0 +1,23 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar alianzas y convenios institucionales"
+    id="C4.5"
+    documentation="Establecer y mantener acuerdos de cooperación, convenios interinstitucionales o alianzas público-privadas que fortalezcan el cumplimiento de la misión institucional.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.58"/>
+  <properties
+      key="impactoFODA"
+      value="3.5"/>
+</archimate:Capability>

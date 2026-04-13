@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar riesgos institucionales"
+    id="id-7eb852467c25458a997f0e41f05f0289"
+    documentation="Identificar, analizar, valorar y monitorear condiciones internas o externas que puedan afectar el cumplimiento del mandato institucional.">
+  <properties
+      key="impactoFODA"
+      value="-3"/>
+  <properties
+      key="madurezCapacidad"
+      value="2"/>
+</archimate:Capability>

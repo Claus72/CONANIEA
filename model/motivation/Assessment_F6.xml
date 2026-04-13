@@ -1,0 +1,11 @@
+<archimate:Assessment
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Red de Colaboración Estratégica"
+    id="F6"
+    documentation="La fortaleza identificada como 'Red de Colaboración Estratégica' representa un aspecto positivo interno que contribuye a la misión institucional. Descripción original: Convenios con instituciones dominicanas, alianzas estratégicas">
+  <properties
+      key="signoImpacto"
+      value="1"/>
+  <profiles
+      href="folder.xml#id-6e5191b7940443348047d7ed41d2f576"/>
+</archimate:Assessment>

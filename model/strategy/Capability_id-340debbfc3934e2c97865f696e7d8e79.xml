@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Evaluar el resultado educativo"
+    id="id-340debbfc3934e2c97865f696e7d8e79"
+    documentation="Medición sistemática de resultados y aprendizajes, incluyendo percepción de participantes, nivel de aplicación y pertinencia del contenido.">
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

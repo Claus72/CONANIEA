@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ciudadano requiere información sobre el alcance de sus derechos"
+    id="530cf64f-dad5-4bae-a29f-337ce35c093f"
+    documentation="El ciudadano tiene dudas o inquietudes respecto al alcance o ejercicio de sus derechos fundamentales.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

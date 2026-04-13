@@ -1,0 +1,5 @@
+<archimate:BusinessRole
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rol"
+    id="id-ac02779b8dbb4112b234749c3c0f583e"
+    documentation="Responsabilidad específica que un actor asume dentro de un proceso determinado, distinguiendo responsabilidades operativas, de coordinación o de decisión."/>

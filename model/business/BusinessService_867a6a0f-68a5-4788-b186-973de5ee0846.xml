@@ -1,0 +1,18 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Atención de casos oficiosos"
+    id="867a6a0f-68a5-4788-b186-973de5ee0846"
+    documentation="Apertura de investigaciones de oficio por parte del Defensor del Pueblo ante indicios de violación de derechos.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessService>

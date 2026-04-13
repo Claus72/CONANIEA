@@ -1,0 +1,18 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Reclamación"
+    id="944ec94c-9f76-41d4-b798-39e99e800e61"
+    documentation="Recepción y gestión de reclamos por violaciones de derechos fundamentales atribuibles a entidades públicas o privadas.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessService>

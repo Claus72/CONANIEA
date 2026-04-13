@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Monitorear y retroalimentar a los actores sociales"
+    id="id-1c3f54f7130348bfb4668239b3b99603"
+    documentation="Capacidad para evaluar la efectividad de los espacios participativos y recoger aprendizajes y propuestas desde la ciudadanía.">
+  <properties
+      key="impactoFODA"
+      value="-3"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

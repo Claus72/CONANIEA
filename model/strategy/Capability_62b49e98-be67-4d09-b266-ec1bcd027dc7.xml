@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar y ejecutar auditorías"
+    id="62b49e98-be67-4d09-b266-ec1bcd027dc7"
+    documentation="Programar, realizar y documentar auditorías,  internas o externas, que den cuenta del estado general del control interno en sus diferentes ámbitos (finanzas, procesos, seguridad, tecnología, etc.)">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

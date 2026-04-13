@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de la gobernanza tecnológica"
+    id="id-aebeb8f71df7451aa69ce0b6c0b3adb2"
+    documentation="Proceso orientado a definir marcos, políticas, planes y decisiones sobre el uso de las TIC, asegurando que las inversiones, proyectos y soluciones tecnológicas se alineen con la estrategia institucional y con las capacidades del modelo de gestión.">
+  <properties
+      key="estadoProceso"
+      value="1"/>
+</archimate:BusinessProcess>

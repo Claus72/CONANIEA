@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Supervisar la disponibilidad y uso de los fondos"
+    id="id-cd4a1361b0874a2cad31bfd4ddb69dd3"
+    documentation="Capacidad para verificar la adecuación y suficiencia de los recursos financieros y asegurar su uso conforme a fines institucionales y las normativas aplicables.">
+  <properties
+      key="madurezCapacidad"
+      value="3.8"/>
+</archimate:Capability>

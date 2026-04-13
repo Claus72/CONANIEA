@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseñar metodológicamente los espacios participativos"
+    id="id-51ee1ed70218401eb75acc372b9d8e69"
+    documentation="Capacidad para estructurar mecanismos de participación adaptados al contexto, los actores involucrados y los objetivos del encuentro.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

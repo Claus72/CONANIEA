@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Monitorear medios"
+    id="id-de269448a5c8462da1776765857b85e2"
+    documentation="Habilidad para medir alcance, comprensión, apropiación y efectos de las acciones comunicativas en relación con los derechos humanos y el posicionamiento institucional">
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

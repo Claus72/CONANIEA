@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Correspondencia entrante"
+    id="id-a4f5c240be4a43158ce659c3cc6c9893"
+    documentation="Evento que ocurre cuando la institución recibe una comunicación formal proveniente de una fuente externa."/>

@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="BItácora de actividades de diarias de mantenimiento"
+    id="id-1c7e7ec427b44d2bb3d8f51eda4769fe"
+    documentation="Registro estructurado de las actividades de mantenimiento realizadas diariamente, incluyendo tareas ejecutadas, recursos utilizados y observaciones técnicas."/>

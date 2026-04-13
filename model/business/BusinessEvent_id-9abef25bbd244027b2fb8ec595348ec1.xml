@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Solicitud de servicio de transportación"
+    id="id-9abef25bbd244027b2fb8ec595348ec1"
+    documentation="Evento que ocurre cuando se requiere la asignación de un medio de transporte institucional para el cumplimiento de actividades oficiales."/>

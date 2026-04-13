@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Establecer dirección estratégica"
+    id="C1.1"
+    documentation="Definir, comunicar y mantener la orientación estratégica de la organización, alineando las decisiones institucionales con la misión, visión y prioridades de alto nivel.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C1.1"/>
+  <properties
+      key="impactoFODA"
+      value="-4"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

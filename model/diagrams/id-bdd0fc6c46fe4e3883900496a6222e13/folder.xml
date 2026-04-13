@@ -1,0 +1,5 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="6. Fases ADM"
+    id="id-bdd0fc6c46fe4e3883900496a6222e13"
+    documentation="Contiene los entregables de arquitectura por fase del ADM. Cada subcarpeta representa una fase (Preliminary a H) y almacena vistas, catálogos, matrices o reportes con versión, autor y fecha. No se deben crear elementos nuevos aquí: todo debe referenciar al repositorio común."/>

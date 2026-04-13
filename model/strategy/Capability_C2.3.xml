@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseñar y gestionar metas e indicadores institucionales"
+    id="C2.3"
+    documentation="Capacidad para establecer metas institucionales, definir indicadores de desempeño y asegurar su coherencia, trazabilidad y utilidad para el monitoreo, la evaluación y la toma de decisiones.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C2.3"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

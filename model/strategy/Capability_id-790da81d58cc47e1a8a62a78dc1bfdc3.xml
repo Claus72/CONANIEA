@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar cumplimiento de contratos y condiciones pactadas"
+    id="id-790da81d58cc47e1a8a62a78dc1bfdc3"
+    documentation="Capacidad para verificar que los bienes y servicios adquiridos cumplan con las condiciones técnicas,">
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

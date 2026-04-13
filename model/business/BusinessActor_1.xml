@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Jefe de gabinete"
+    id="1"
+    documentation="Coordina y supervisa todo el accionar de la institución para la protección de los derechos fundamentales.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

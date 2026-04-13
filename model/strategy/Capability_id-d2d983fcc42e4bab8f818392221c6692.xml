@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Elaborar y formular el presupuesto institucional"
+    id="id-d2d983fcc42e4bab8f818392221c6692"
+    documentation="Capacidad para estructurar la propuesta presupuestaria anual, alineada con los objetivos institucionales y las normativas aplicables.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

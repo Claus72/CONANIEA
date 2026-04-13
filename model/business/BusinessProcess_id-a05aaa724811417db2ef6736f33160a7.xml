@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de mesas de participación e incidencia "
+    id="id-a05aaa724811417db2ef6736f33160a7"
+    documentation="Proceso orientado a convocar, coordinar y dinamizar espacios de diálogo estructurado entre sujetos sociales, organizaciones comunitarias, instituciones públicas y el Defensor del Pueblo, con el fin de abordar problemáticas que afectan derechos colectivos o comunitarios, y generar rutas de acción compartidas.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

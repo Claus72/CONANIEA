@@ -1,0 +1,24 @@
+<archimate:DataObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Identificación personal"
+    id="3e73c76a-8202-4112-bbb6-bf240bdcbe4f"
+    documentation="Documento oficial de identificación como cédula o pasaporte, requerido para acceder a los servicios.">
+  <properties
+      key="continuumLayer"
+      value="Data"/>
+  <properties
+      key="continuumClassification"
+      value="Foundation"/>
+  <properties
+      key="tipoDoc"
+      value="Identificación"/>
+  <properties
+      key="tipoDocCod"
+      value="ID"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:DataObject>

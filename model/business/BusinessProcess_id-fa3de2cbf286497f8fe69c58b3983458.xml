@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Organización y montaje de evento"
+    id="id-fa3de2cbf286497f8fe69c58b3983458"
+    documentation="Proceso operativo mediante el cual se planifica, coordina y ejecuta la realización logística y comunicacional de actividades institucionales presenciales o virtuales, materializando decisiones estratégicas previamente definidas.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar compras y contrataciones"
+    id="id-fc753fc53bd141a89f82431dab26aa29"
+    documentation="Capacidad para identificar necesidades, elaborar planes de adquisiciones y programar procesos conforme a las metas institucionales.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

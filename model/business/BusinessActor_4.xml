@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección de Comunicaciones"
+    id="4"
+    documentation="Dirige estrategias de comunicación y relaciones públicas para fortalecer la imagen institucional.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

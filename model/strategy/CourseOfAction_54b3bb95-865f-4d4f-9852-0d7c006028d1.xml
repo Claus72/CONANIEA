@@ -1,0 +1,18 @@
+<archimate:CourseOfAction
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Programas de promoción e investigación"
+    id="54b3bb95-865f-4d4f-9852-0d7c006028d1"
+    documentation="Líneas institucionales para la promoción de derechos y producción de conocimiento público.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:CourseOfAction>

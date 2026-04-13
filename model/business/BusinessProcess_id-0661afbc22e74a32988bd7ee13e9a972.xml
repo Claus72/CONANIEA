@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de contrato"
+    id="id-0661afbc22e74a32988bd7ee13e9a972"
+    documentation="Proceso destinado a asegurar el cumplimiento de las obligaciones contractuales por parte de los proveedores, así como a registrar su ejecución y eventuales modificaciones.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

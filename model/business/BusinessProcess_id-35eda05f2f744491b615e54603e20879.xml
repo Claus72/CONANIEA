@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Medición de indicadores de proceso"
+    id="id-35eda05f2f744491b615e54603e20879"
+    documentation="Proceso que permite definir, monitorear y analizar indicadores asociados al desempeño de los procesos institucionales, a fin de generar información útil para la toma de decisiones, el control de gestión y la mejora continua.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

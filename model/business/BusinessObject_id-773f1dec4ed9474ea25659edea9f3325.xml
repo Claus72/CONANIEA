@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de incidentes tecnológicos"
+    id="id-773f1dec4ed9474ea25659edea9f3325"
+    documentation="Registro consolidado de los incidentes reportados o detectados que afectan la operación tecnológica, incluyendo su clasificación, tratamiento y resolución."/>

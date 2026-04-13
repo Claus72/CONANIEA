@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Designa"
+    id="id-5c38b51dde2b4346b7f9844d7cc2698c"
+    directed="true">
+  <source
+      xsi:type="archimate:Stakeholder"
+      href="Stakeholder_id-0f3d23bcc8104b729ce1a6ec69438d16.xml#id-0f3d23bcc8104b729ce1a6ec69438d16"/>
+  <target
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-2592d3e38d304aa4ada92d25b6618746.xml#id-2592d3e38d304aa4ada92d25b6618746"/>
+</archimate:AssociationRelationship>

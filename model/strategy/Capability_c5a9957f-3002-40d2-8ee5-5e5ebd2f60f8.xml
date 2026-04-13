@@ -1,0 +1,27 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar los procesos y mejora continua"
+    id="c5a9957f-3002-40d2-8ee5-5e5ebd2f60f8"
+    documentation="Diseñar, formalizar, monitorear y mejorar sistemáticamente los procesos institucionales conforme al sistema de gestión adoptado, asegurando su coherencia con el diseño organizacional y los resultados planificados.">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.04"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.95"/>
+  <properties
+      key="nodoDocumental"
+      value="PRC"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Modelado de capacidades"
+    id="id-d4315dfad0634bf79637c3d57f776ae7"
+    documentation="Proceso orientado a identificar y organizar lo que la institución debe ser capaz de hacer para cumplir sus funciones, alineado directamente con el modelado funcional. Incorpora marcos de buenas prácticas nacionales o internacionales que la institución haya adoptado o que se deriven de exigencias normativas.">
+  <properties
+      key="nodo"
+      value="ARQ-1.2"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,11 @@
+<archimate:AssignmentRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-93b84c4d2aed4b89b1784aa9a01f875c">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-202ace68e0494650969da7d5a312eb58.xml#id-202ace68e0494650969da7d5a312eb58"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-868a4fb8301d45dda55a592a4f62b363.xml#id-868a4fb8301d45dda55a592a4f62b363"/>
+</archimate:AssignmentRelationship>

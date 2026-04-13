@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de medidas preventivas y correctivas"
+    id="id-774074fc8e4142c480897ba2935eb616"
+    documentation="Proceso a través del cual se identifican y analizan no conformidades, hallazgos u oportunidades de mejora en la gestión institucional, y se planifican acciones que permitan eliminar causas, mitigar impactos o prevenir su recurrencia.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

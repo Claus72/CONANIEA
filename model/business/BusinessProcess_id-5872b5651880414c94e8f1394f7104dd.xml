@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseño plan de análisis"
+    id="id-5872b5651880414c94e8f1394f7104dd"
+    documentation="Proceso mediante el cual se define el enfoque metodológico y operativo de una investigación, estableciendo objetivos, técnicas de recolección, fuentes y cronograma.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

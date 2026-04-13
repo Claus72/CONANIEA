@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar y sostener el desempeño institucional"
+    id="C8"
+    documentation="Observar el funcionamiento institucional con mirada crítica, comprender su rendimiento, sostener sus logros y transformarlos en impulso para la mejora continua.">
+  <properties
+      key="continuumClassification"
+      value="macro"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.05"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.33"/>
+  <properties
+      key="nodoDocumental"
+      value="DSP"/>
+</archimate:Capability>

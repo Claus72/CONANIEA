@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de transportación"
+    id="id-3023cefc7ccc4e2ba931784662cc772e"
+    documentation="Proceso que articula el uso de vehículos institucionales y servicios de transporte para satisfacer necesidades de movilidad de personas y bienes.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

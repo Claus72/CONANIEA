@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Recomendaciones de auditoría"
+    id="id-9015ec7c91f34823b95fbc80c9198fdd"
+    documentation="Propuestas de acción emitidas por la instancia auditora, orientadas a corregir, mitigar o eliminar los hallazgos identificados. Pueden incluir mejoras de proceso, ajustes normativos o acciones disciplinarias."/>

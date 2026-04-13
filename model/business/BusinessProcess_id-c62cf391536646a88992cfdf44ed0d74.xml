@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Recepción de solicitudes"
+    id="id-c62cf391536646a88992cfdf44ed0d74"
+    documentation="Proceso mediante el cual la institución formaliza el ingreso de una solicitud ciudadana relativa a una presunta vulneración de derechos, asegurando su clasificación, registro, evaluación de pertinencia conforme al mandato legal, y la prestación de servicios de orientación o asistencia que faciliten una respuesta institucional adecuada a la naturaleza de la solicitud.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,8 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Cierre de casos"
+    id="id-3a6588e66d71497cbb81f9f9fa9c5d7b">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

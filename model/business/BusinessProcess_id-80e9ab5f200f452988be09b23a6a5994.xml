@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mantenimiento de infraestructura y equipamiento"
+    id="id-80e9ab5f200f452988be09b23a6a5994"
+    documentation="Proceso destinado a conservar las condiciones funcionales y operativas de los espacios físicos institucionales y su equipamiento mediante la programación, ejecución y seguimiento de acciones de mantenimiento y detección de daños.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

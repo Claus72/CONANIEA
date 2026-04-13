@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de seguridad de la información"
+    id="id-77d66a4c7c28420dbb15bf1aa5964d48"
+    documentation="Proceso que establece el marco de protección de los activos de información institucional, definiendo políticas, controles y mecanismos de gestión de riesgos que resguarden la confidencialidad, integridad y disponibilidad de los datos.">
+  <properties
+      key="estadoProceso"
+      value="1"/>
+</archimate:BusinessProcess>

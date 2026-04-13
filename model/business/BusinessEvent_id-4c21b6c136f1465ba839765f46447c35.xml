@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Identificación de posible conducta anti-jurídica"
+    id="id-4c21b6c136f1465ba839765f46447c35"
+    documentation="Evento que se configura cuando el Defensor toma conocimiento de hechos que podrían constituir una actuación contraria al ordenamiento jurídico o a principios de garantía de derechos, habilitando la apertura de una actuación de oficio."/>

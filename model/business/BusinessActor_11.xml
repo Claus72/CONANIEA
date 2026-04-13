@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección Financiera"
+    id="11"
+    documentation="Dirige y supervisa procesos presupuestarios y contables para garantizar el uso racional de los recursos financieros.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

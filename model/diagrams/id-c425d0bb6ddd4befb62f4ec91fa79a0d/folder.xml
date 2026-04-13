@@ -1,0 +1,8 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Patrones y plantillas"
+    id="id-c425d0bb6ddd4befb62f4ec91fa79a0d">
+  <features
+      name="labelExpression"
+      value="${name}"/>
+</archimate:Folder>

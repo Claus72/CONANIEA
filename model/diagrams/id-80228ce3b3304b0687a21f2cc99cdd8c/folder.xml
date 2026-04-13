@@ -1,0 +1,9 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="4. Librería de estándares y referencias"
+    id="id-80228ce3b3304b0687a21f2cc99cdd8c"
+    documentation="Repositorio de artefactos normativos y reutilizables: bloques de construcción (ABB/SBB), modelos de referencia, estándares institucionales y patrones de diseño. Este contenido es transversal y debe usarse como base para asegurar consistencia y alineación con marcos externos.">
+  <features
+      name="labelExpression"
+      value="${property:tipoDocCod} - ${name} -${property:estado}, ${property:version} "/>
+</archimate:Folder>

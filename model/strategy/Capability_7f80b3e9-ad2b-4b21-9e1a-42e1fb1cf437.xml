@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar la ejecucion de acciones formativas"
+    id="7f80b3e9-ad2b-4b21-9e1a-42e1fb1cf437"
+    documentation="Capacidad para implementar actividades educativas, presenciales o virtuales, adaptadas a las características y necesidades de los destinatarios.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

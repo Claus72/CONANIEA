@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseñar y ejecutar investigaciones aplicadas"
+    id="id-ad315a2d714d4aa9a8fb55c60f9f4bbb"
+    documentation="Capacidad para planificar y llevar a cabo estudios sobre derechos humanos y problemáticas sociales relevantes para la misión institucional.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

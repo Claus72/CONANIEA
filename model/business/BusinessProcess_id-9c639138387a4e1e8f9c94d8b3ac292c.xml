@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de campaña de información"
+    id="id-9c639138387a4e1e8f9c94d8b3ac292c"
+    documentation="Proceso integrador mediante el cual se planifica, coordina y evalúa la ejecución articulada de acciones comunicacionales orientadas a un objetivo específico definido en el marco del plan estratégico de comunicación.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

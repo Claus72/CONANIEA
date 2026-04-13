@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Modelado funcional"
+    id="id-cda766811d884f1fa45c176fd2baa20d"
+    documentation="Proceso mediante el cual se identifican y estructuran las funciones misionales y de apoyo del Defensor del Pueblo a partir del marco jurídico y normativo nacional, incluyendo las buenas prácticas y modelos de referencia que dicho marco habilite o requiera. Define el alcance institucional sobre el cual se construyen las etapas subsiguientes.">
+  <properties
+      key="nodo"
+      value="ARQ-1.1"/>
+</archimate:BusinessProcess>

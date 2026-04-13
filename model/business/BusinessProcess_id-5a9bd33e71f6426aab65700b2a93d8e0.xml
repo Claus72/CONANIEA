@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión del conocimiento y aprendizaje organizacional"
+    id="id-5a9bd33e71f6426aab65700b2a93d8e0"
+    documentation="Proceso orientado a institucionalizar el aprendizaje organizacional, mediante la captura, sistematización y organización del conocimiento generado por la experiencia institucional. Su propósito es asegurar la continuidad, coherencia y acumulación de criterios, prácticas y aprendizajes relevantes, fortaleciendo la capacidad de la institución para sostener su desempeño, adaptarse y actuar de manera consistente en el tiempo.">
+  <properties
+      key="estadoProceso"
+      value="1"/>
+</archimate:BusinessProcess>

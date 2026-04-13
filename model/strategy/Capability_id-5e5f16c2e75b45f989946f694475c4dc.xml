@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Intervenir para la resolución de casos"
+    id="id-5e5f16c2e75b45f989946f694475c4dc"
+    documentation="Capacidad para incidir en la resolución de los casos mediante recomendaciones y articulación interinstitucional, acompañando a las partes involucradas y respetando los límites del mandato institucional.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.8"/>
+</archimate:Capability>

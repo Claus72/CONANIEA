@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Evaluación y adjudicación de ofertas"
+    id="id-2ec864d9f4fa40aeb156f166b671474c"
+    documentation="Proceso orientado a determinar la oferta más conveniente para el interés institucional, según criterios técnicos, económicos y jurídicos establecidos.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

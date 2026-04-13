@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Formulación presupuestaria"
+    id="id-c1036aa6f64f487e94339bbbff1a3714"
+    documentation="Proceso orientado a proyectar los recursos necesarios para el cumplimiento de las metas institucionales mediante la elaboración del presupuesto anual conforme al marco estratégico y normativo vigente. ">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión contable"
+    id="id-e8e4e555c8144261861b9d0224ca4e46"
+    documentation="Proceso orientado a registrar, clasificar y controlar los hechos económicos de la institución, asegurando la integridad del inventario contable y el registro financiero para fines de rendición de cuentas.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Proceso"
+    id="id-74b113d45a9c4e30a008e3cb0434f631"
+    documentation="Representación abstracta de una secuencia coherente de actividades que contribuyen a la realización de una capacidad. El proceso no describe la operación paso a paso, sino que modela una unidad lógica de acción relevante para el análisis arquitectónico."/>

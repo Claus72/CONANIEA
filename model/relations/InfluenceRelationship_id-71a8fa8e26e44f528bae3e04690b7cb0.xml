@@ -1,0 +1,11 @@
+<archimate:InfluenceRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-71a8fa8e26e44f528bae3e04690b7cb0">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-2592d3e38d304aa4ada92d25b6618746.xml#id-2592d3e38d304aa4ada92d25b6618746"/>
+  <target
+      xsi:type="archimate:Stakeholder"
+      href="Stakeholder_id-8243333888f849adadffa8a090564032.xml#id-8243333888f849adadffa8a090564032"/>
+</archimate:InfluenceRelationship>

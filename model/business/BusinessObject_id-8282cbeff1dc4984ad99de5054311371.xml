@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Inventario de infraestructura de TI"
+    id="id-8282cbeff1dc4984ad99de5054311371"
+    documentation="Registro consolidado de los componentes físicos y de plataforma que conforman la infraestructura tecnológica institucional, incluyendo su ubicación, estado y responsable."/>

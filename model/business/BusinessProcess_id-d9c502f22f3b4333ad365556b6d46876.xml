@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Modelado de estructura organizacional"
+    id="id-d9c502f22f3b4333ad365556b6d46876"
+    documentation="Proceso mediante el cual se representan las unidades, roles y relaciones formales de la institución en coherencia con las funciones, capacidades y procesos previamente modelados, asegurando que la estructura organizacional habilite y soporte el desempeño institucional requerido.">
+  <properties
+      key="nodo"
+      value="ARQ-1.4"/>
+</archimate:BusinessProcess>

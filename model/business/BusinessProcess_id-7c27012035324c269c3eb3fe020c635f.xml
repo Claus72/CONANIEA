@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Notificación"
+    id="id-7c27012035324c269c3eb3fe020c635f"
+    documentation="Proceso mediante el cual la institución comunica formal y documentadamente a las autoridades competentes las conclusiones, recomendaciones o decisiones adoptadas como resultado del tratamiento de un caso, garantizando su recepción oficial y trazabilidad administrativa.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Impugnación de proceso de compra"
+    id="id-f27b01a89b6f4f928c82760ccfbeac91"
+    documentation="Evento que se produce cuando un oferente presenta formalmente un recurso o impugnación contra un acto o etapa del proceso de contratación, activando el mecanismo institucional de revisión."/>

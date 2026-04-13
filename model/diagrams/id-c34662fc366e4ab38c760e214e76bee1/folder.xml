@@ -1,0 +1,5 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="5. Gobernanza y requisitos"
+    id="id-c34662fc366e4ab38c760e214e76bee1"
+    documentation="Incluye requerimientos, restricciones, principios de arquitectura, decisiones documentadas y evidencias de cumplimiento. Todos los elementos aquí deben estar trazados con otros artefactos del modelo. Es el núcleo normativo del repositorio."/>

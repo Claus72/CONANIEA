@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Base de datos de evaluación de personal"
+    id="id-fae18cbe9458416fb01852d1622769bb"
+    documentation="Estructura organizada que consolida información histórica y vigente sobre evaluaciones de desempeño del personal, permitiendo su trazabilidad y análisis agregado."/>

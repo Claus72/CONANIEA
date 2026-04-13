@@ -1,0 +1,5 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Subproceso"
+    id="id-f2d4f5d64e0345f79ff70262e24b776e"
+    documentation="Desagregación conceptual de un proceso principal, utilizada únicamente cuando el nivel de complejidad, variabilidad o criticidad del proceso lo amerita. Su inclusión busca mejorar la comprensión analítica, no documentar exhaustivamente la operación."/>

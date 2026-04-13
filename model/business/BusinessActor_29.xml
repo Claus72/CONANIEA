@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Beneficios y Relaciones Laborales"
+    id="29"
+    documentation="Administra los beneficios y relaciones laborales para garantizar condiciones equitativas.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

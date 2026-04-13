@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ejercer el control interno"
+    id="C1.3"
+    documentation="Establecer marcos de toma de decisiones, roles, responsabilidades y mecanismos de supervisión que garanticen transparencia, rendición de cuentas y alineación estratégica.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.02"/>
+  <properties
+      key="nodoDocumental"
+      value="CTL"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.75"/>
+</archimate:Capability>

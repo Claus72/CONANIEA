@@ -1,0 +1,12 @@
+<archimate:AssignmentRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Assignment"
+    id="id-66a99855acc64cd78c054d666e7e5854">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-0102369e4692428eb52d627152a60236.xml#id-0102369e4692428eb52d627152a60236"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-68d96aab787c4f3cbacb1fb446fafa02.xml#id-68d96aab787c4f3cbacb1fb446fafa02"/>
+</archimate:AssignmentRelationship>

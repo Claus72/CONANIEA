@@ -1,0 +1,18 @@
+<archimate:BusinessFunction
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Educación ciudadana"
+    id="49a2a31f-86c3-41b8-b8ea-4fd9bad44c6f"
+    documentation="Función misional de sensibilización, formación y empoderamiento de la ciudadanía en el ejercicio de sus derechos.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessFunction>

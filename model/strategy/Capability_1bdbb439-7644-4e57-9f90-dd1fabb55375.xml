@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Controlar cambios en los procesos"
+    id="1bdbb439-7644-4e57-9f90-dd1fabb55375"
+    documentation="Gestionar las modificaciones en los procesos de manera planificada, asegurando que se mantenga la coherencia y eficacia del sistema de gestión.">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

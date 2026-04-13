@@ -1,0 +1,12 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificación estratégica"
+    id="id-b33757424297406e8ea489c14c19ff22"
+    documentation="Elaborar, revisar y consolidar el marco estratégico institucional mediante el análisis del contexto, la definición de objetivos y prioridades, y la construcción del Plan Estratégico Institucional (PEI) como instrumento orientador de mediano plazo.">
+  <properties
+      key="nodo"
+      value="PLN-000-001"/>
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

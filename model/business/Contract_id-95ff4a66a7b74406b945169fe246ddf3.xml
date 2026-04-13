@@ -1,0 +1,10 @@
+<archimate:Contract
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Política de comunicación"
+    id="id-95ff4a66a7b74406b945169fe246ddf3">
+  <properties
+      key="EstadoObjeto"
+      value="Existente"/>
+  <profiles
+      href="folder.xml#id-38d48456f13843ea8031ba128a07f4ec"/>
+</archimate:Contract>

@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ejecutar procesos de contratación"
+    id="id-363d39b6440b49fbaa9fb56bbb352949"
+    documentation="Capacidad para conducir procedimientos de compra en sus distintas modalidades, desde la convocatoria hasta la adjudicación.">
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.5"/>
+</archimate:Capability>

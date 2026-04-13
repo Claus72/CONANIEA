@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Reclutamiento, Selección y Evaluación"
+    id="28"
+    documentation="Gestiona la captación y selección de personal conforme a las necesidades institucionales.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

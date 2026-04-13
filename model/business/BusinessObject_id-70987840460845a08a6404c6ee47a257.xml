@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Devolución de expediente"
+    id="id-70987840460845a08a6404c6ee47a257"
+    documentation="Acto administrativo mediante el cual se retorna un expediente de pago que no ha cumplido con los criterios de validación financiera o documental establecidos."/>

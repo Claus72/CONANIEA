@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar redes de comunidades académicas y técnicas"
+    id="id-ca96165cbc6548309b45046394b7b818"
+    documentation="Capacidad para establecer puentes con actores especializados (universidades, centros de estudio, think tanks) a fin de fortalecer la calidad, pertinencia y legitimidad del conocimiento producido.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Producir contenidos multiformato"
+    id="59a41dc4-9c18-4c4c-bbc7-c7f1009ce2a8"
+    documentation="Habilidad para generar materiales en diversos medios (audiovisuales, impresos, digitales) con criterios de accesibilidad e inclusión.">
+  <properties
+      key="madurezCapacidad"
+      value="3.0"/>
+</archimate:Capability>

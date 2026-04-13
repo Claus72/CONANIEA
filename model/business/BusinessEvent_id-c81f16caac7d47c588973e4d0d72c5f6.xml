@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Incidente"
+    id="id-c81f16caac7d47c588973e4d0d72c5f6"
+    documentation="Evento no planificado que interrumpe o deteriora la calidad de un servicio de TI"/>

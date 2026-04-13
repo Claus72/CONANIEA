@@ -1,0 +1,10 @@
+<archimate:Contract
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Política de voluntariado"
+    id="id-1e7a32531d754c06b7c9565d089abbd1">
+  <properties
+      key="EstadoObjeto"
+      value="En proceso"/>
+  <profiles
+      href="folder.xml#id-38d48456f13843ea8031ba128a07f4ec"/>
+</archimate:Contract>

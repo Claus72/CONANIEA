@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Virtualización de contenidos"
+    id="id-2cc3b11738c6492391bfe2f6d9ea4d39"
+    documentation="Proceso que transforma los programas académicos en diseños instruccionales aptos para entornos digitales, prioriza su incorporación al catálogo virtual institucional y gestiona su disponibilidad a través del aula virtual.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

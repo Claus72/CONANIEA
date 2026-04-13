@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificación de compras y contrataciones"
+    id="id-5a98290cc9164ce98a1f38b414ddaaaf"
+    documentation="Proceso orientado a anticipar las necesidades de bienes y servicios de la institución mediante la programación anual de adquisiciones, en coherencia con la planificación operativa.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,18 @@
+<archimate:Product
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Constitución Animada"
+    id="5e35c524-9186-4dae-afad-a91c280a714b"
+    documentation="Material audiovisual educativo distribuido por el Defensor del Pueblo.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:Product>

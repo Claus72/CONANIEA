@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Notificaciones"
+    id="15"
+    documentation="Gestiona la correcta ejecución de notificaciones administrativas y judiciales del Defensor del Pueblo.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

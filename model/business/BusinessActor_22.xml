@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Observatorio de Gobernanza y Estado de Derecho"
+    id="22"
+    documentation="Analiza y documenta información sobre gobernanza y estado de derecho en República Dominicana.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

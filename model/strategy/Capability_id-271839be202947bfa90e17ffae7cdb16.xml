@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar correspondencia y comunicaciones físicas"
+    id="id-271839be202947bfa90e17ffae7cdb16"
+    documentation="Capacidad para recibir, clasificar, distribuir y dar seguimiento a la correspondencia institucional entrante y saliente">
+  <properties
+      key="madurezCapacidad"
+      value="3.5"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:Goal
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Proteger los derechos de las personas en situación de vulnerabilidad."
+    id="9e350b19-3578-4139-9da2-6174d7988ad1"
+    documentation="Una mirada especial a las personas y grupos de personas que se encuentran en condiciones de vulnerabilidad: la población envejeciente, los niños y adolescentes, las mujeres, la población penitenciaria, los migrantes, los discapacitados, y otros que, de manera permanente o circunstancial, se hallan en una situación de desprotección.">
+  <properties
+      key="nodo"
+      value="1.2"/>
+</archimate:Goal>

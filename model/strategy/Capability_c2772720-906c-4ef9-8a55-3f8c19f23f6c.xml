@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseñar procesos operativos"
+    id="c2772720-906c-4ef9-8a55-3f8c19f23f6c"
+    documentation="Diseñar la lógica funcional de los procesos institucionales, identificando sus entradas, actividades, responsables, salidas e interacciones, en coordinación con las áreas responsables de su ejecución.">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

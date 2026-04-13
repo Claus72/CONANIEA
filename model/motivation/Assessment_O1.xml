@@ -1,0 +1,13 @@
+<archimate:Assessment
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Reconocimiento y Confianza Pública"
+    id="O1"
+    documentation="La oportunidad identificada como 'Reconocimiento y Confianza Pública' corresponde a una condición externa favorable que la institución podría aprovechar para mejorar su impacto. Descripción original: Valoración positiva de la institución por la población, aumento de la confianza ciudadana, valoración positiva frente a organismos financieros del Estado">
+  <properties
+      key="signoImpacto"
+      value="1"/>
+  <properties
+      key="signoImpacto"/>
+  <profiles
+      href="folder.xml#id-16170a8e47ef43f9953696b8725d2394"/>
+</archimate:Assessment>

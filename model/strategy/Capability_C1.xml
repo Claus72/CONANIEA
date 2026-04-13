@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Liderar y dirigir estratégicamente"
+    id="C1"
+    documentation="Dotar a la organización de sentido, dirección y conducción estratégica para actuar con eficacia en contextos cambiantes.">
+  <properties
+      key="continuumClassification"
+      value="macro"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.01"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.73"/>
+  <properties
+      key="nodoDocumental"
+      value="LID"/>
+</archimate:Capability>

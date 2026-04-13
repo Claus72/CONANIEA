@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Evaluación del desempeño institucional"
+    id="id-dca00a2f02e14d3b9b9ebce29d35b1ed"
+    documentation="Proceso orientado a analizar de manera sistemática el desempeño de la institución en relación con sus objetivos estratégicos, su funcionamiento operativo y la madurez de sus capacidades organizativas. Incluye tanto el seguimiento periódico de variables críticas como la evaluación integral de resultados, causas y efectos, con foco en la mejora y la conducción institucional.">
+  <properties
+      key="estadoProceso"
+      value="2"/>
+</archimate:BusinessProcess>

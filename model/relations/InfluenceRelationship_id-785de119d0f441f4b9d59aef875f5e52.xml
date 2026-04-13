@@ -1,0 +1,12 @@
+<archimate:InfluenceRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Protege y salvaguarda derechos"
+    id="id-785de119d0f441f4b9d59aef875f5e52">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-2592d3e38d304aa4ada92d25b6618746.xml#id-2592d3e38d304aa4ada92d25b6618746"/>
+  <target
+      xsi:type="archimate:Stakeholder"
+      href="Stakeholder_id-5543693a57b24d5a9928d3479fc59bed.xml#id-5543693a57b24d5a9928d3479fc59bed"/>
+</archimate:InfluenceRelationship>

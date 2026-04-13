@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Supervisar seguridad de la información y continuidad operativa"
+    id="id-5762889b4e574a95b054b4358bea21a3"
+    documentation="Capacidad para proteger los activos digitales de la institución y garantizar su disponibilidad ante incidentes o amenazas.">
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

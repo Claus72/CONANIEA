@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Estructura organizacional"
+    id="id-8370517ae84449f2bb169898713e8eb8"
+    documentation="Representación formal de la organización institucional, incluyendo unidades, dependencias y líneas de autoridad, tal como se encuentran definidas al momento del análisis. En esta arquitectura se considera como un insumo de referencia, no como un elemento de diseño dentro del alcance del modelo."/>

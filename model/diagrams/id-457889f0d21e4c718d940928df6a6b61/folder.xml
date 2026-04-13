@@ -1,0 +1,9 @@
+<archimate:Folder
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="3. Contenido de arquitectura"
+    id="id-457889f0d21e4c718d940928df6a6b61"
+    documentation="Contiene los elementos reutilizables que conforman la arquitectura objetivo y las arquitecturas de transición. Aquí se modelan capacidades, servicios, aplicaciones, componentes y relaciones clave que serán utilizados en entregables o vistas del ADM. Evitar duplicaciones.">
+  <features
+      name="labelExpression"
+      value="${property:nodo} - ${property:tipoDocCod} - ${name} -${property:estado} v${property:version} "/>
+</archimate:Folder>

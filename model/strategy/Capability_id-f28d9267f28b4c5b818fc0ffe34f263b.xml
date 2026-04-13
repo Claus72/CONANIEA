@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Identificar actores y oportunidades de colaboración"
+    id="id-f28d9267f28b4c5b818fc0ffe34f263b"
+    documentation="Capacidad para mapear, analizar y priorizar organizaciones, sectores y espacios estratégicos de vinculación institucional.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Departamento de Investigación"
+    id="17"
+    documentation="Ejecuta investigaciones sobre violaciones a derechos fundamentales y formula recomendaciones para su protección.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

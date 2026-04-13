@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección de Planificación y Desarrollo"
+    id="3"
+    documentation="Asesora en políticas, planes y proyectos institucionales, asegurando eficiencia y mejora continua de los procesos.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

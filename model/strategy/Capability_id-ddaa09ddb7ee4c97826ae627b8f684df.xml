@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Coordinar acciones colaborativas"
+    id="id-ddaa09ddb7ee4c97826ae627b8f684df"
+    documentation="Capacidad para implementar iniciativas de corresponsabilidad (como el voluntariado, campañas conjuntas, o trabajo interinstitucional en territorio).">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

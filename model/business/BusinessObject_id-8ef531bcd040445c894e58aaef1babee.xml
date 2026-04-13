@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Agenda diaria de servicio"
+    id="id-8ef531bcd040445c894e58aaef1babee"
+    documentation="Registro estructurado de los requerimientos de transporte agendados para una jornada determinada."/>

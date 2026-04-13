@@ -1,0 +1,11 @@
+<archimate:Assessment
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Falta de Actualización Normativa"
+    id="D10"
+    documentation="La debilidad identificada como 'Falta de Actualización Normativa' refleja una limitación interna que afecta el funcionamiento o la eficiencia de la organización. Descripción original: Del marco normativo">
+  <properties
+      key="signoImpacto"
+      value="-1"/>
+  <profiles
+      href="folder.xml#id-7cb105795d504ff9b9a51380f1d3e828"/>
+</archimate:Assessment>

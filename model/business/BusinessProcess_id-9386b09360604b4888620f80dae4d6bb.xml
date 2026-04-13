@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de la articulación y comunicación institucional"
+    id="id-9386b09360604b4888620f80dae4d6bb"
+    documentation="Coordinar las relaciones institucionales y la comunicación estratégica con actores internos y externos, asegurando coherencia entre los mensajes emitidos, las decisiones adoptadas y las prioridades definidas por la conducción institucional.">
+  <properties
+      key="estadoProceso"
+      value="2"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,11 @@
+<archimate:Assessment
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Factores de Inestabilidad"
+    id="A5"
+    documentation="La amenaza identificada como 'Factores de Inestabilidad' se refiere a un factor externo que podría poner en riesgo la estabilidad o los objetivos de la organización. Descripción original: Cambio de gobierno/por relaciones interinstitucionales, crisis sanitaria, económica y social">
+  <properties
+      key="signoImpacto"
+      value="-1"/>
+  <profiles
+      href="folder.xml#id-20946d7b2d2c447fb1dc2a31f30eb23e"/>
+</archimate:Assessment>

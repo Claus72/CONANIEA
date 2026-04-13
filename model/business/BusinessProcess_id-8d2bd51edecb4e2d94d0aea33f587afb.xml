@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseño de indicadores de desempeño"
+    id="id-8d2bd51edecb4e2d94d0aea33f587afb"
+    documentation="Definir y formalizar indicadores para el seguimiento y evaluación de la planificación, asegurando trazabilidad, pertinencia y coherencia con los objetivos institucionales.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

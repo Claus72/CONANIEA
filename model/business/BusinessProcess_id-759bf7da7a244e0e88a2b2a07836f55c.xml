@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Preparación de compra"
+    id="id-759bf7da7a244e0e88a2b2a07836f55c"
+    documentation="Proceso destinado a estructurar técnicamente los requerimientos de compra, asegurando la integridad de la información necesaria para convocar al proceso de contratación acorde a la normativa vigente y al tipo y objeto de contratación.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Proveer soporte técnico a usuarios institucionales"
+    id="id-02a9be9f60ae4ed8ac553e8071253bc7"
+    documentation="Capacidad para asistir al personal en el uso y solución de problemas relacionados con herramientas tecnológicas.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

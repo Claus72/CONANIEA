@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar políticas institucionales y normativas internas"
+    id="id-4ea6401941f940f0ab1269f8608f2df7"
+    documentation="Capacidad para definir, mantener, actualizar y comunicar las políticas generales que orientan la actuación de la institución, asegurando su coherencia, pertinencia y alineación con el mandato, los principios éticos y los marcos normativos aplicables.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

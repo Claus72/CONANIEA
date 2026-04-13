@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ejecución presupuestaria"
+    id="id-2b92ceea2d484baf98c86c957b072381"
+    documentation="Proceso destinado a producir estados e informes sobre la ejecución presupuestaria y contable, como soporte para la gestión interna, la fiscalización y la transparencia institucional.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

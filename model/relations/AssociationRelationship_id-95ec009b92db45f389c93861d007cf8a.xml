@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Presenta quejas"
+    id="id-95ec009b92db45f389c93861d007cf8a"
+    directed="true">
+  <source
+      xsi:type="archimate:Stakeholder"
+      href="Stakeholder_id-5543693a57b24d5a9928d3479fc59bed.xml#id-5543693a57b24d5a9928d3479fc59bed"/>
+  <target
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-2592d3e38d304aa4ada92d25b6618746.xml#id-2592d3e38d304aa4ada92d25b6618746"/>
+</archimate:AssociationRelationship>

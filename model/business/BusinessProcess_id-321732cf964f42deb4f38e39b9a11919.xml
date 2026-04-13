@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Control documental"
+    id="id-321732cf964f42deb4f38e39b9a11919"
+    documentation="Proceso orientado a asegurar la disponibilidad, vigencia y trazabilidad de la documentación institucional relacionada con los procesos, mediante la gestión de versiones, accesos y conservación de documentos maestros.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

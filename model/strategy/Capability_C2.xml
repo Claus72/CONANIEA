@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar estrategias y operaciones"
+    id="C2"
+    documentation="Traducir la dirección estratégica en líneas de acción concretas, articulando recursos, estructuras y operaciones para garantizar la implementación efectiva de los planes institucionales.">
+  <properties
+      key="continuumClassification"
+      value="macro"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.03"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.77"/>
+  <properties
+      key="nodoDocumental"
+      value="PLN"/>
+</archimate:Capability>

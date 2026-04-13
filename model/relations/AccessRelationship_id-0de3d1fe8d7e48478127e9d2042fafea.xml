@@ -1,0 +1,13 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Oferta aceptada"
+    id="id-0de3d1fe8d7e48478127e9d2042fafea"
+    accessType="1">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-1f931f9264fd4c97ab23b13490eb37cb.xml#id-1f931f9264fd4c97ab23b13490eb37cb"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-903de593d9854619bc50703118e61e4d.xml#id-903de593d9854619bc50703118e61e4d"/>
+</archimate:AccessRelationship>

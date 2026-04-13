@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Fomentar el bienestar y clima organizacional"
+    id="C3.4"
+    documentation="Promover un entorno laboral saludable, motivador e inclusivo, que contribuya al compromiso, satisfacción y bienestar del personal.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="CAF.C3.4"/>
+  <properties
+      key="impactoFODA"
+      value="-4"/>
+  <properties
+      key="madurezCapacidad"
+      value="2"/>
+</archimate:Capability>

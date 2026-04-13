@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar tecnologías de información y comunicación"
+    id="C4.2"
+    documentation="Gestionar de forma estratégica la infraestructura tecnológica, los sistemas de información y los servicios digitales de la organización.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.14"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.29"/>
+</archimate:Capability>

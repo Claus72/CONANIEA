@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de incidente de seguridad"
+    id="id-e3c723846e234e5a81b4742c3854fe45"
+    documentation="Base estructurada de casos en los que se haya materializado o intentado materializar un evento que comprometa la confidencialidad, integridad o disponibilidad de la información institucional."/>

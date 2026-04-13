@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Desarrollar al personal"
+    id="id-26688b05890e43bea8314a130f3d6acf"
+    documentation="Capacidad para diseñar, implementar y evaluar procesos de formación, capacitación, desarrollo de carrera y fortalecimiento de competencias del personal.">
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

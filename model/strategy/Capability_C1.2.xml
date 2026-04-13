@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Conducir el cambio organizacional"
+    id="C1.2"
+    documentation="Planificar, liderar y facilitar procesos de transformación interna, incluyendo cambios estructurales, tecnológicos o culturales, asegurando la adopción por parte del personal.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C1.3"/>
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

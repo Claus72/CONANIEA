@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Análisis de información"
+    id="id-e9cf79a4098e4cbebf3a5e5a71a3636b"
+    documentation="Proceso mediante el cual se interpretan los datos recolectados y procesados en función de los objetivos de estudio establecidos, dando lugar tanto a productos de investigación sistemática como a análisis situacionales orientados a la comprensión de fenómenos emergentes, coyunturales o de interés institucional.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

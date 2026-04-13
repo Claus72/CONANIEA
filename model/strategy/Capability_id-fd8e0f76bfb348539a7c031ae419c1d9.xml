@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar la infraestructura y los servicios internos"
+    id="id-fd8e0f76bfb348539a7c031ae419c1d9"
+    documentation="Capacidad para administrar las instalaciones físicas y coordinar los servicios logísticos que aseguran el funcionamiento cotidiano, seguro y accesible de la institución.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Apoyo"/>
+  <properties
+      key="nodo"
+      value="ARQ-01.02.11"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.79"/>
+</archimate:Capability>

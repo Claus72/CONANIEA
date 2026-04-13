@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Generación de informes financieros"
+    id="id-6bec4be8edb247e8b79f703d879e617b"
+    documentation="Proceso destinado a producir estados e informes sobre la ejecución presupuestaria y contable, como soporte para la gestión interna, la fiscalización y la transparencia institucional.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

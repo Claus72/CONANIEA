@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Informe de ejecución contable"
+    id="id-af4321f63389418ab767291d71bc2743"
+    documentation="Documento que reporta el estado de avance del presupuesto aprobado, en términos de ingresos y gastos."/>

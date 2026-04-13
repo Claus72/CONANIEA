@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Diseño de procesos"
+    id="id-765bfea5daf042bfa088b1719866664d"
+    documentation="Proceso mediante el cual se estructuran y documentan los procedimientos institucionales, definiendo su propósito, alcance, responsables, actividades, indicadores y recursos, así como los instrumentos y mecanismos de soporte necesarios para su correcta implementación.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

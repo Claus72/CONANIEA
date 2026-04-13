@@ -1,0 +1,5 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Requisición de materiales"
+    id="id-346ad92ddf4f40f8af11d8621cb32c31"
+    documentation="Evento que ocurre cuando se solicita la provisión de bienes o insumos necesarios para el funcionamiento institucional."/>

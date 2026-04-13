@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Supervisar condiciones de seguridad y accesibilidad"
+    id="id-5f20fa2fcec8455c87fa87214710c21e"
+    documentation="Capacidad para garantizar que las instalaciones cumplan con los requisitos de seguridad física y accesibilidad universal para todas las personas.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.3"/>
+</archimate:Capability>

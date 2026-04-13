@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ciudadano identifica una violación de derechos fundamentales"
+    id="2a13aba9-3db2-4a6c-af22-d3628df1a7ab"
+    documentation="El ciudadano detecta una vulneración a sus derechos fundamentales por parte de un actor público o privado.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

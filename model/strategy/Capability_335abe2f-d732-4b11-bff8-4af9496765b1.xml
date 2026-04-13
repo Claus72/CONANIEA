@@ -1,0 +1,15 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Producir conocimiento y análisis situacionales"
+    id="335abe2f-d732-4b11-bff8-4af9496765b1"
+    documentation="Capacidad para generar, sistematizar y compartir conocimiento que contribuya a visibilizar problemáticas de derechos humanos, fundamentar acciones institucionales y enriquecer el debate público.">
+  <properties
+      key="nodo"
+      value="ARQ-01.02.09"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.67"/>
+  <properties
+      key="nodoDocumental"
+      value="CON"/>
+</archimate:Capability>

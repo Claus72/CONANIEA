@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Planificar y mantener la infraestructura tecnológica"
+    id="id-8d1a4ff300b2427fbded24a76a60b14e"
+    documentation="Capacidad para gestionar redes, equipos, servidores, conectividad y demás recursos físicos y virtuales de TI.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

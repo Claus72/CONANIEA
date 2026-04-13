@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ciudadano se presenta con un caso fuera del alcance del Defensor"
+    id="89a9b228-0226-48aa-8453-219edcac2bfd"
+    documentation="Se presenta un ciudadano con un caso que no corresponde a la competencia del Defensor del Pueblo.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

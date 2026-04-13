@@ -1,0 +1,9 @@
+<archimate:BusinessProcess
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestión de auditorías"
+    id="id-a33887503c9749c5991c73e980625257"
+    documentation="Planificar, ejecutar y documentar auditorías internas sobre funciones, procesos o áreas de la institución, con el fin de evaluar el cumplimiento normativo, la eficiencia operativa y la integridad administrativa. Incluye la identificación de hallazgos y la emisión de recomendaciones para la mejora.">
+  <properties
+      key="estadoProceso"
+      value="3"/>
+</archimate:BusinessProcess>

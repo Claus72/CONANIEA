@@ -1,0 +1,24 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Alinear la estrategia organizacional"
+    id="C2.2"
+    documentation="Asegurar que los planes operativos, proyectos e iniciativas estén alineados con los objetivos estratégicos institucionales, promoviendo coherencia en todos los niveles.">
+  <properties
+      key="continuumClassification"
+      value="sub"/>
+  <properties
+      key="origen"
+      value="CAF"/>
+  <properties
+      key="continuumLayer"
+      value="Estratégico"/>
+  <properties
+      key="nodo"
+      value="CAF.C2.4"/>
+  <properties
+      key="impactoFODA"
+      value="-2"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

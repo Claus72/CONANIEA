@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Facilitar procesos de diálogo"
+    id="0894c4b6-13d8-467d-8610-a5ad0707e905"
+    documentation="Habilidad institucional para dinamizar encuentros, garantizar la inclusión de voces diversas y mediar en la construcción colectiva.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.8"/>
+</archimate:Capability>

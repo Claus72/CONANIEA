@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Realizar el diseño curricular y pedagógico"
+    id="7be1fe4b-77e2-4051-aa2b-31473126304d"
+    documentation="Elaboración de contenidos, enfoques metodológicos y estrategias formativas alineadas con los objetivos institucionales.">
+  <properties
+      key="impactoFODA"
+      value="-1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.7"/>
+</archimate:Capability>

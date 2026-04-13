@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Definir requerimientos técnicos y alcance de contrataciones"
+    id="id-187360525d634838b19d42d163f2fd95"
+    documentation="Capacidad para formular especificaciones claras, completas y pertinentes que orienten adecuadamente los procesos de compra y contratación.">
+  <properties
+      key="impactoFODA"
+      value="2"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

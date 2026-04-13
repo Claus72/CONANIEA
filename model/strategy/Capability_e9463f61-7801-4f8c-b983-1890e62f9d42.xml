@@ -1,0 +1,21 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar acciones correctivas y preventivas"
+    id="e9463f61-7801-4f8c-b983-1890e62f9d42"
+    documentation="Analizar no conformidades reales o potenciales y establecer acciones que eliminen sus causas y eviten su recurrencia o aparición.">
+  <properties
+      key="fuente"
+      value="Norma ISO:9001"/>
+  <properties
+      key="origen"
+      value="Externo"/>
+  <properties
+      key="continuumClassification"
+      value="Industry"/>
+  <properties
+      key="continuumLayer"
+      value="Negocio"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

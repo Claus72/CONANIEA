@@ -1,0 +1,9 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar sistemas de información institucionales"
+    id="id-076a053238f34d2b826d95901b519717"
+    documentation="Capacidad para administrar las plataformas, aplicaciones y bases de datos que dan soporte a la operación del DP.">
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

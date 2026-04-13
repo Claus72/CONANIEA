@@ -1,0 +1,12 @@
+<archimate:InfluenceRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rinde cuentas"
+    id="id-2941331484344976a2b1563d5d2eef77">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-2592d3e38d304aa4ada92d25b6618746.xml#id-2592d3e38d304aa4ada92d25b6618746"/>
+  <target
+      xsi:type="archimate:Stakeholder"
+      href="Stakeholder_id-0f3d23bcc8104b729ce1a6ec69438d16.xml#id-0f3d23bcc8104b729ce1a6ec69438d16"/>
+</archimate:InfluenceRelationship>

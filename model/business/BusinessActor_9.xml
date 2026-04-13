@@ -1,0 +1,9 @@
+<archimate:BusinessActor
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Dirección Ejecutiva"
+    id="9"
+    documentation="Planifica y controla procesos administrativos y financieros para asegurar la adecuada gestión de recursos.">
+  <properties
+      key="fuente"
+      value="Manual Organizacional de Funciones, v 001 publicado en la web"/>
+</archimate:BusinessActor>

@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Negociar y formalizar acuerdos de cooperación"
+    id="id-503eab7312c5450db17b81df2993b72b"
+    documentation="Capacidad para establecer las condiciones y compromisos que regulan las relaciones de colaboración institucional.">
+  <properties
+      key="impactoFODA"
+      value="6"/>
+  <properties
+      key="madurezCapacidad"
+      value="3"/>
+</archimate:Capability>

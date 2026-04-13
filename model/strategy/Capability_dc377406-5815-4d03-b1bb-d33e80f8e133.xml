@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Gestionar redes institucionales y comunitarias"
+    id="dc377406-5815-4d03-b1bb-d33e80f8e133"
+    documentation="Competencia para establecer, sostener y dinamizar vínculos con actores organizados, comunidades y liderazgos territoriales.">
+  <properties
+      key="impactoFODA"
+      value="1"/>
+  <properties
+      key="madurezCapacidad"
+      value="2.5"/>
+</archimate:Capability>

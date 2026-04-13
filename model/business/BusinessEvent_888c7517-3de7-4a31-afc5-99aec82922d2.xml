@@ -1,0 +1,18 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ciudadano solicita mediación para resolver conflicto"
+    id="888c7517-3de7-4a31-afc5-99aec82922d2"
+    documentation="El ciudadano solicita formalmente la intervención del Defensor del Pueblo como mediador en un conflicto.">
+  <properties
+      key="continuumLayer"
+      value="Business"/>
+  <properties
+      key="continuumClassification"
+      value="Organization-Specific"/>
+  <properties
+      key="origen"
+      value="Interno"/>
+  <properties
+      key="fuente"
+      value="Carta de servicios a la ciudadanía"/>
+</archimate:BusinessEvent>

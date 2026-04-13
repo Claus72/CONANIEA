@@ -1,0 +1,5 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registro de despacho de materiales"
+    id="id-3651194e43d743abae41cc3401bf9b66"
+    documentation="Documento que acredita la entrega de materiales desde almacén a una unidad solicitante."/>

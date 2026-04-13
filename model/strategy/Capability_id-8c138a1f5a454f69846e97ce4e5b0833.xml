@@ -1,0 +1,12 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mantener y conservar las instalaciones"
+    id="id-8c138a1f5a454f69846e97ce4e5b0833"
+    documentation="Capacidad para planificar, ejecutar o supervisar acciones de mantenimiento preventivo y correctivo de instalaciones, mobiliario, equipos y vehículos institucionales.">
+  <properties
+      key="impactoFODA"
+      value="0"/>
+  <properties
+      key="madurezCapacidad"
+      value="3.0"/>
+</archimate:Capability>
